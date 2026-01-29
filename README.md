@@ -1,6 +1,44 @@
 # py_handles_csv
 reading and writing CSV files in python using csv and pandas module
 
+## Python Version Compatibility
+
+**Current Version:** Python 3.13
+**Pandas Version:** 3.0.0
+
+This project has been migrated from Python 3.9 to Python 3.13 and is fully compatible with Python 3.13.
+
+### Requirements
+
+- Python 3.13 or higher
+- pandas 3.0.0 or higher (for pandas-related scripts)
+
+### Installation
+
+To set up the environment for Python 3.13:
+
+```bash
+# Create a virtual environment with Python 3.13
+python3.13 -m venv venv
+
+# Activate the virtual environment
+source venv/bin/activate  # On Linux/Mac
+# or
+venv\Scripts\activate  # On Windows
+
+# Install required dependencies
+pip install pandas
+```
+
+### Migration Notes
+
+**Python 3.13 Migration (January 2026):**
+- Fixed f-string syntax error in `csv_dictreader.py` where quote characters conflicted with f-string delimiters
+- Updated `csv_dictreader.py` to properly use DictReader with dictionary key access instead of index-based access
+- All scripts validated and tested on Python 3.13
+- Pandas 3.0.0 confirmed compatible with all scripts
+- Note: Pandas 3.0 may show UserWarnings about date format inference, which is expected behavior and does not affect functionality
+
 # What CSV Stands For ?
 **CSV** stands for **Comma Separated Values File** is just like a plain file that uses 
 a different approach for structuring data.
